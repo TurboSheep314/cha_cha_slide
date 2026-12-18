@@ -19,7 +19,9 @@ setup(
     license='TODO: License declaration',
     tests_require=['pytest'],
     entry_points={
-        'console_scripts': ['hello = cha_cha_slide.hello_node:main'
-        ],
+        'console_scripts': ['hello = cha_cha_slide.hello_node:main',
+	'perception_node = cha_cha_slide.piece_perception_node:main'
+	 
+       ],
     },
 )
